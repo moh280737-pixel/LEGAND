@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> LEGENDS </title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- شاشة البداية -->
+
+<div id="loading">
+
+<img src="logo.png" class="logo">
+
+<h1>LEGENDS</h1>
+
+</div>
+
+<!-- الصفحة الرئيسية -->
+
+<section id="home" class="page active">
+
+<img src="logo.png" class="mainLogo">
+
+<h1>LEGENDS</h1>
+
+<div class="card">
+
+<h2>   ㅤ ㅤㅤ سلام عليكم ㅤ   </h2>
+
+<p>ㅤㅤServer LEGENDSㅤㅤㅤㅤ</p>
+
+</div>
+
+<div class="card">
+
+<h2>IP</h2>
+
+<p>SON.....</p>
+
+</div>
+
+</section>
+
+<!-- صفحة الأوامر -->
+
+<section id="commands" class="page">
+
+<h1>📢 الأوامر</h1>
+
+<div class="menuCard" onclick="showPage('citizen')">
+
+<img src="citizen.png">
+
+<h2>👥 المواطنين</h2>
+
+</div>
+
+<div class="menuCard" onclick="showPage('gang')">
+
+<img src="gang.png">
+
+<h2>⚔️ GANG</h2>
+
+</div>
+
+<div class="menuCard" onclick="showPage('faction')">
+
+<img src="faction.png">
+
+<h2>🛡️ FACTION</h2>
+
+</div>
+
+</section>
+<!-- صفحة المواطنين -->
+
+<section id="citizen" class="page">
+
+<button class="back" onclick="showPage('commands')">⬅ رجوع</button>
+
+<img src="citizen.png" class="pageImg">
+
+<h1>👥 المواطنين</h1>
+
+<div class="commands">
+
+<button class="accordion">/sendloc</button>
+<div class="panel">إرسال موقعك.</div>
+
+<button class="accordion">/Showid [ID]</button>
+<div class="panel">إعطاء البطاقة الشخصية.</div>
+
+<button class="accordion">/Pay</button>
+<div class="panel">تحويل الأموال.</div>
+
+<button class="accordion">/handsup</button>
+<div class="panel">رفع يدك.</div>
+
+<button class="accordion">/Frisk</button>
+<div class="panel">تفتيش شخص.</div>
+
+<button class="accordion">/Dropgun</button>
+<div class="panel">رمي السلاح في الأرض.</div>
+
+<button class="accordion">/Grabgun</button>
+<div class="panel">حمل السلاح المرمي.</div>
+
+<button class="accordion">/Fixvw</button>
+<div class="panel">إذا كنت لا ترى اللاعبين.</div>
+
+<button class="accordion">/Lock</button>
+<div class="panel">قفل السيارة.</div>
+
+<button class="accordion">/Call</button>
+<div class="panel">الاتصال بأي شخص أو بالشرطة.</div>
+
+<button class="accordion">/join</button>
+<div class="panel">بدء العمل.</div>
+
+<button class="accordion">/Buyhouse</button>
+<div class="panel">شراء منزل.</div>
+
+<button class="accordion">/Buyvehicle</button>
+<div class="panel">شراء سيارة.</div>
+
+<button class="accordion">/inv</button>
+<div class="panel">عرض الحقيبة.</div>
+
+<button class="accordion">/robbiz</button>
+<div class="panel">سرقة محل.</div>
+
+<button class="accordion">/RDM ID</button>
+<div class="panel">طلب أدمن.</div>
+
+<button class="accordion">/location</button>
+<div class="panel">أوامر الوظائف.</div>
+
+<button class="accordion">/accept death</button>
+<div class="panel">إنهاء الشخصية.</div>
+
+<button class="accordion">/quitjob</button>
+<div class="panel">الخروج من الوظيفة.</div>
+
+<button class="accordion">/stuck</button>
+<div class="panel">إذا علقت في مكان.</div>
+
+<button class="accordion">/buy</button>
+<div class="panel">شراء من المحلات.</div>
+
+<button class="accordion">/sell</button>
+<div class="panel">بيع الأغراض.</div>
+
+</div>
+
+</section>
+<!-- صفحة GANG -->
+
+<section id="gang" class="page">
+
+<button class="back" onclick="showPage('commands')">⬅ رجوع</button>
+
+<img src="gang.png" class="pageImg">
+
+<h1>⚔️ GANG</h1>
+
+<div class="commands">
+
+<button class="accordion">/gang invite (ID)</button>
+<div class="panel">إرسال دعوة انضمام إلى العصابة.</div>
+
+<button class="accordion">/gang rank (ID Rank)</button>
+<div class="panel">تغيير رتبة عضو في العصابة.</div>
+
+<button class="accordion">/gang kick (ID)</button>
+<div class="panel">طرد عضو من العصابة.</div>
+
+<button class="accordion">/gang roster</button>
+<div class="panel">عرض جميع أعضاء العصابة.</div>
+
+<button class="accordion">/gang skin (0-10)</button>
+<div class="panel">تغيير سكن العصابة.</div>
+
+<button class="accordion">/gang online</button>
+<div class="panel">عرض الأعضاء المتصلين.</div>
+
+<button class="accordion">/gang quit confirm</button>
+<div class="panel">الخروج من العصابة.</div>
+
+<button class="accordion">/gang offlinekick</button>
+<div class="panel">طرد عضو غير متصل.</div>
+
+<button class="accordion">/drag (ID)</button>
+<div class="panel">سحب شخص.</div>
+
+<button class="accordion">/gstash</button>
+<div class="panel">فتح خزنة العصابة.</div>
+
+<button class="accordion">/selldreg</button>
+<div class="panel">بيع المخدرات.</div>
+
+<button class="accordion">/grespawncars</button>
+<div class="panel">إرجاع وإصلاح سيارات العصابة.</div>
+
+<button class="accordion">/userdreg</button>
+<div class="panel">استخدام المخدرات.</div>
+
+<button class="accordion">/usercrack</button>
+<div class="panel">استخدام الكراك.</div>
+
+<button class="accordion">/usermeht</button>
+<div class="panel">استخدام الميث.</div>
+
+<button class="accordion">/robbank</button>
+<div class="panel">سرقة البنك.</div>
+
+<button class="accordion">/capture</button>
+<div class="panel">السيطرة على نقطة.</div>
+
+<button class="accordion">/claim</button>
+<div class="panel">الاستيلاء على التيرف.</div>
+
+<button class="accordion">/f</button>
+<div class="panel">الدردشة مع أعضاء العصابة.</div>
+
+<button class="accordion">/togturfs</button>
+<div class="panel">إظهار مناطق حرب العصابات.</div>
+
+<button class="accordion">/bandana</button>
+<div class="panel">تفعيل شارة العصابة.</div>
+
+<button class="accordion">/tie</button>
+<div class="panel">تكبيل شخص.</div>
+
+<button class="accordion">/Grabgun</button>
+<div class="panel">حمل السلاح من الأرض.</div>
+
+<button class="accordion">/Dropgun</button>
+<div class="panel">رمي السلاح في الأرض.</div>
+
+<button class="accordion">/Frisk</button>
+<div class="panel">تفتيش شخص.</div>
+
+</div>
+
+</section>
+<!-- صفحة FACTION -->
+
+<section id="faction" class="page">
+
+<button class="back" onclick="showPage('commands')">⬅ رجوع</button>
+
+<img src="faction.png" class="pageImg">
+
+<h1>🛡️ FACTION</h1>
+
+<div class="commands">
+
+<button class="accordion">/faction invite</button>
+<div class="panel">إضافة عضو إلى المنظمة.</div>
+
+<button class="accordion">/faction kick</button>
+<div class="panel">طرد عضو من المنظمة.</div>
+
+<button class="accordion">/faction rank</button>
+<div class="panel">إعطاء رتبة لعضو.</div>
+
+<button class="accordion">/faction offlinekick</button>
+<div class="panel">طرد عضو غير متصل.</div>
+
+<button class="accordion">/faction roster</button>
+<div class="panel">عرض جميع أعضاء المنظمة.</div>
+
+<button class="accordion">/faction respawncars</button>
+<div class="panel">إرجاع سيارات المنظمة.</div>
+
+<button class="accordion">/takeweaponlic</button>
+<div class="panel">سحب رخصة الأسلحة.</div>
+
+<button class="accordion">/takecarlic</button>
+<div class="panel">سحب رخصة القيادة.</div>
+
+<button class="accordion">/take</button>
+<div class="panel">مصادرة الأسلحة أو المخدرات.</div>
+
+<button class="accordion">/ticket</button>
+<div class="panel">إعطاء مخالفة.</div>
+
+<button class="accordion">/gov</button>
+<div class="panel">إرسال إعلان حكومي.</div>
+
+<button class="accordion">/deploy</button>
+<div class="panel">إنشاء حاجز.</div>
+
+<button class="accordion">/undeploy</button>
+<div class="panel">إزالة حاجز.</div>
+
+<button class="accordion">/undeployall</button>
+<div class="panel">إزالة جميع الحواجز.</div>
+
+<button class="accordion">/mdc</button>
+<div class="panel">فتح الكمبيوتر.</div>
+
+<button class="accordion">/badge</button>
+<div class="panel">تشغيل أو إيقاف الشارة.</div>
+
+<button class="accordion">/vticket</button>
+<div class="panel">مخالفة سيارة.</div>
+
+<button class="accordion">/dl</button>
+<div class="panel">عرض معلومات السيارة.</div>
+
+<button class="accordion">/Cuff ID</button>
+<div class="panel">تكبيل شخص.</div>
+
+<button class="accordion">/Uncuff ID</button>
+<div class="panel">فك تكبيل شخص.</div>
+
+<button class="accordion">/Detain ID</button>
+<div class="panel">إدخال شخص مكبل إلى السيارة.</div>
+
+<button class="accordion">/vtake</button>
+<div class="panel">مصادرة محتويات السيارة.</div>
+
+<button class="accordion">/giveweaponlic</button>
+<div class="panel">إعطاء رخصة أسلحة.</div>
+
+<button class="accordion">/impound</button>
+<div class="panel">حجز سيارة.</div>
+
+<button class="accordion">/charge</button>
+<div class="panel">إضافة شخص إلى قائمة المطلوبين.</div>
+
+</div>
+
+</section>
+<!-- صفحة الأخبار -->
+
+<section id="news" class="page">
+
+<button class="back" onclick="showPage('home')">⬅ رجوع</button>
+
+<img src="logo.png" class="pageImg">
+
+<h1>🚨 الأخبار</h1>
+
+<div class="card">
+
+<h2>الأخبار من قبل المطور</h2>
+
+<p>ضع الأخبار التي تريدها هنا.</p>
+
+</div>
+
+<div class="card">
+
+<h2>آخر التحديثات</h2>
+
+<p>سيتم اضافه WITELISTE</p>
+
+</div>
+
+</section>
+
+<!-- صفحة الإعدادات -->
+
+<section id="settings" class="page">
+
+<button class="back" onclick="showPage('home')">⬅ رجوع</button>
+
+<img src="logo.png" class="pageImg">
+
+<h1>⚙️ الإعدادات</h1>
+
+<div class="card">
+
+<h2>🌍 اللغة</h2>
+
+<button class="lang">🇩🇿 العربية</button>
+
+<button class="lang">🇬🇧 English</button>
+
+<button class="lang">🇫🇷 Français</button>
+
+</div>
+
+</section>
+
+<!-- القائمة السفلية -->
+
+<nav>
+
+<button onclick="showPage('home')">⌂</button>
+
+<button onclick="showPage('commands')">☰</button>
+
+<button onclick="showPage('news')">📰</button>
+
+<button onclick="showPage('settings')">⚙</button>
+
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Cairo,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* شاشة البداية */
+
+#loading{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.logo{
+width:160px;
+filter:drop-shadow(0 0 20px #FFD700);
+}
+
+#loading h1{
+margin-top:20px;
+color:#FFD700;
+font-size:40px;
+}
+
+/* الصفحات */
+
+.page{
+display:none;
+padding:20px;
+padding-bottom:90px;
+min-height:100vh;
+}
+
+.page.active{
+display:block;
+}
+
+/* الشعار */
+
+.mainLogo,
+.pageImg{
+width:140px;
+display:block;
+margin:20px auto;
+border-radius:20px;
+border:3px solid #FFD700;
+box-shadow:0 0 20px #FFD700;
+}
+
+/* العناوين */
+
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#FFD700;
+}
+
+h2{
+margin-bottom:10px;
+}
+
+/* البطاقات */
+
+.card{
+background:#171717;
+border:2px solid #FFD700;
+border-radius:15px;
+padding:18px;
+margin-bottom:20px;
+box-shadow:0 0 12px rgba(255,215,0,.4);
+}
+
+/* بطاقات الأقسام */
+
+.menuCard{
+background:#171717;
+border:2px solid #FFD700;
+border-radius:15px;
+padding:15px;
+margin-bottom:20px;
+text-align:center;
+cursor:pointer;
+transition:.3s;
+}
+
+.menuCard:hover{
+transform:scale(1.03);
+background:#1f1f1f;
+}
+
+.menuCard img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+.menuCard h2{
+color:#FFD700;
+}
+
+/* زر الرجوع */
+
+.back{
+background:#FFD700;
+color:#000;
+border:none;
+padding:10px 18px;
+border-radius:10px;
+font-size:16px;
+margin-bottom:20px;
+cursor:pointer;
+}
+
+/* الأوامر */
+
+.accordion{
+width:100%;
+background:#171717;
+color:#fff;
+border:2px solid #FFD700;
+padding:15px;
+margin-top:10px;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+text-align:right;
+}
+
+.accordion:hover{
+background:#FFD700;
+color:#000;
+}
+
+.panel{
+display:none;
+background:#101010;
+border:2px solid #FFD700;
+border-top:none;
+padding:15px;
+border-radius:0 0 10px 10px;
+margin-bottom:10px;
+}
+
+/* اللغات */
+
+.lang{
+width:100%;
+padding:15px;
+margin-top:10px;
+background:#171717;
+color:#fff;
+border:2px solid #FFD700;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+.lang:hover{
+background:#FFD700;
+color:#000;
+}
+
+/* القائمة */
+
+nav{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:70px;
+background:#111;
+display:flex;
+justify-content:space-around;
+align-items:center;
+border-top:2px solid #FFD700;
+}
+
+nav button{
+background:none;
+border:none;
+color:#fff;
+font-size:28px;
+cursor:pointer;
+}
+
+nav button:hover{
+color:#FFD700;
+}
+
+/* الهاتف */
+
+@media(max-width:600px){
+
+.menuCard img{
+height:150px;
+}
+
+.mainLogo,
+.pageImg{
+width:110px;
+}
+}
